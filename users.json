@@ -1,0 +1,38 @@
+[
+    {
+        "username": "seed",
+        "full_name": "Sistema",
+        "role": "Importação Inicial",
+        "password": "seed_password_123"
+    },
+    {
+        "username": "tecnico1",
+        "full_name": "João Silva",
+        "role": "Técnico de Manutenção",
+        "password": "senha123"
+    },
+    {
+        "username": "operador_A",
+        "full_name": "Maria Souza",
+        "role": "Operadora de Logística",
+        "password": "maria_pass"
+    },
+    {
+        "username": "tecnico2",
+        "full_name": "Carlos Pereira",
+        "role": "Técnico de Qualidade",
+        "password": "carlos_pass"
+    },
+    {
+        "username": "vendas",
+        "full_name": "Equipe de Vendas",
+        "role": "Comercial",
+        "password": "vendas_pass"
+    },
+    {
+        "username": "admin",
+        "full_name": "Admin Geral",
+        "role": "Administrador",
+        "password": "admin_pass"
+    }
+]
